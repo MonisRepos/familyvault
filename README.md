@@ -4,6 +4,8 @@ A private document vault for families. Each member stores their own documents
 (Aadhaar, PAN, passport, marksheets, medical reports, insurance…) and can see
 other members' documents only when they share them.
 
+> Picking this up again? Start with [STATUS.md](STATUS.md).
+
 **Stack:** Next.js 15 (App Router) · Tailwind CSS 4 · Supabase (Postgres, Auth, Storage) · deploys on Vercel.
 
 ## Phase 1 features
